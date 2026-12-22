@@ -1,0 +1,19 @@
+COMMERCIAL PROPRIETARY SOFTWARE LICENSE — AAZOVO HRMS
+
+Copyright (c) 2026 Aazovo HRMS Vendor. All rights reserved.
+
+This software distribution ("Software") is licensed—not sold—to the authorized
+Client exclusively for internal human resources operations on the Client's
+designated domain(s) and infrastructure.
+
+RESTRICTIONS:
+1. You may not redistribute, resell, sublicense, publish, or make the Software
+   available to third parties as a standalone or hosted commercial product.
+2. You may not decompile, reverse engineer, decode protected bytecode, or
+   circumvent licensing controls except where explicitly permitted by applicable law.
+3. Access to configuration files, database migrations, and environment templates
+   is granted strictly for operating, configuring, and maintaining the Client's
+   licensed installation.
+
+Unless otherwise agreed in writing, all intellectual property rights remain
+with the Vendor.
